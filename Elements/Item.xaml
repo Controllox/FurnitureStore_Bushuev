@@ -1,0 +1,48 @@
+﻿<UserControl x:Class="FurnitureStore_Bushuev.Elements.Item"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:FurnitureStore_Bushuev.Elements"
+             mc:Ignorable="d" >
+    <Grid Width="200">
+        <Grid Margin="15"
+              Background="#7FFFFFFF"
+              Height="300"
+              Width="170">
+            <Image x:Name="iImage"
+                   Margin="-10, -10, -10, 120"
+                   Stretch="UniformToFill"
+                   Source="/Images/background.jpg" />
+            <Label x:Name="iPrice" Content="3000 р."
+                   Margin="10, 180, 10, 0"
+                   VerticalAlignment="Top"
+                   HorizontalAlignment="Center"
+                   FontWeight="Bold"
+                   Foreground="Black"/>
+            <Label x:Name="iName"
+                   Content="Наименование"
+                   Margin="10, 210, 10, 0"
+                   VerticalAlignment="Top"
+                   HorizontalAlignment="Center"
+                   FontWeight="Bold"
+                   Foreground="Black" />
+            <Button Content="-" HorizontalAlignment="Left" VerticalAlignment="Bottom"
+                    Width="30" Height="25"
+                    Margin="10, 0, 0, 40"/>
+            <TextBox Text="0" Height="25" Margin="45, 0, 45, 40"
+                     HorizontalContentAlignment="Center" VerticalAlignment="Bottom"
+                     VerticalContentAlignment="Center"/>
+            <Button Content="+"
+                    HorizontalAlignment="Right"
+                    VerticalAlignment="Bottom"
+                    Width="30"
+                    Height="25"
+                    Margin="10, 0, 10, 40" />
+            <Button Content="В КОРЗИНУ"
+                    VerticalAlignment="Bottom"
+                    Height="25"
+                    Margin="10, 0, 10, 10" />
+        </Grid>
+    </Grid>
+</UserControl>
