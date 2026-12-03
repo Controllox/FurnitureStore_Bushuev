@@ -7,7 +7,7 @@ namespace FurnitureStore_Bushuev
         public MainWindow()
         {
             InitializeComponent();
-            OpenPage(new Pages.Main);
+            OpenPage(new Pages.Main());
         }
         public void OpenPage(Page _page)
         {

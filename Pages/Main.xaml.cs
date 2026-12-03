@@ -11,6 +11,10 @@ namespace FurnitureStore_Bushuev.Pages
         {
             InitializeComponent();
             items.Add(new Item("Шкаф", 20000, "shopping.png"));
+            items.Add(new Item("Телевизор", 60000, "televizor.jpg"));
+            items.Add(new Item("Шкаф", 30000, "skav.jpg"));
+            items.Add(new Item("Стул", 5000, "stul.jpg"));
+            items.Add(new Item("Диван", 40000, "boon.jpg"));
             LoadItems();
         }
         public void LoadItems()
